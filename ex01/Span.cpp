@@ -8,9 +8,8 @@ Span::Span(unsigned int N) : _N(N)
 {
 }
 
-Span::Span(const Span& copy)
+Span::Span(const Span& copy) : _v(copy._v), _N(copy._N)
 {
-    *this = copy;
 }
 
 Span& Span::operator=(const Span& src)
